@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and edit
+subscription_id    = "00000000-0000-0000-0000-000000000000"
+student_name       = "yourname"
+student_full_name  = "Your Full Name"
+location           = "italynorth"
+github_oidc_prefix = "repo:OWNER@OWNER_ID/REPO@REPO_ID"
